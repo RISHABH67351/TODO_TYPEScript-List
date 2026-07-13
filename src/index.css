@@ -1,0 +1,43 @@
+/* @tailwind base;
+@tailwind components;
+@tailwind utilities; */
+
+
+@import  "tailwindcss/base";
+@import  "tailwindcss/components";
+@import  "tailwindcss/utilities";
+
+
+
+::-webkit-scrollbar{
+    width: 3px;
+    background-color: transparent;
+}
+
+::-webkit-scrollbar-thumb{
+    background-color: #0ea5e9;
+    border-radius: 10vh;
+}
+
+
+
+*::selection{
+    color: aquamarine;
+    background-color: darkslategrey;
+    scroll-behavior: smooth !important;
+}
+
+
+html, body{
+    width: 100%;
+    height: 100dvh;
+}
+
+
+strong{
+    color: red;
+}
+
+#todo_main_holder{
+    scroll-behavior: smooth !important;
+}
